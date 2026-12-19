@@ -1,6 +1,6 @@
 context:
   name: sofa-beamadapter
-  version: "26.06.00"
+  version: "26.12"
   major_minor: ${{ (version | split('.'))[:2] | join('.') }}
 
 package:
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://github.com/sofa-framework/BeamAdapter/archive/refs/tags/release-v${{ major_minor }}.tar.gz
-  sha256: 3384c6a5031b7d6ad36562e75b1d911d7e55d06d12cd1da6873fa86cde63a5bf
+  sha256: e6ed4d261ee7f0aa4e4a653bc90874396072fc6b8cc4ba30bd5d92480e5ffe8f
 
 build:
   number: 0
